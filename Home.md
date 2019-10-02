@@ -7,4 +7,4 @@ Since the lab is a playground for learning, feedback is highly welcomed. Some su
 - clean code
 - security
 
-In this wiki, check this list of intended features as I learn them, provide feedback or suggestions, or contribute in other ways! 
+In this wiki, check this list of [intended features](https://github.com/willoughbylabs/willoughby-labs/wiki/Features----Learning) as I learn them, provide feedback or suggestions, or contribute in other ways! 
